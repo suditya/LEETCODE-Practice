@@ -15,5 +15,14 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/suditya/LEETCODE-Practice/tree/master/0070-climbing-stairs) |
 | [2742-painting-the-walls](https://github.com/suditya/LEETCODE-Practice/tree/master/2742-painting-the-walls) |
+## Math
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/suditya/LEETCODE-Practice/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/suditya/LEETCODE-Practice/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
